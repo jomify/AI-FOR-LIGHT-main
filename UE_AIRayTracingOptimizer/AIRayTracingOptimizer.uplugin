@@ -1,0 +1,42 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"DisplayName": "AI Ray Tracing Optimizer",
+	"Description": "An AI-driven optimizer for ray tracing settings in Unreal Engine",
+	"Category": "Physics",
+	"CreatedBy": "AI Assistant",
+	"CreatedByURL": "",
+	"EngineVersion": "5.0",
+	"MarketplaceURL": "",
+	"DocsURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "AIRayTracingOptimizer",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "PythonScriptPlugin",
+			"Enabled": true
+		},
+		{
+			"Name": "PythonEditorScripting",
+			"Enabled": true
+		}
+	],
+	"AssetTypes": [],
+	"ThumbnailInfo": {
+		"ThumbnailSize": {
+			"X": 256,
+			"Y": 256
+		}
+	}
+}

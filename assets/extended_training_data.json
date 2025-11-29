@@ -1,0 +1,22 @@
+[
+  {"complexity": 0.1, "triangles": 1000, "dynamic_objects": 0, "light_sources": 1, "reflective_surfaces": 0.1, "refractive_surfaces": 0.0, "emissive_surfaces": 0.0, "best_sample": 4},
+  {"complexity": 0.2, "triangles": 5000, "dynamic_objects": 0, "light_sources": 2, "reflective_surfaces": 0.1, "refractive_surfaces": 0.0, "emissive_surfaces": 0.0, "best_sample": 6},
+  {"complexity": 0.3, "triangles": 10000, "dynamic_objects": 0, "light_sources": 2, "reflective_surfaces": 0.2, "refractive_surfaces": 0.0, "emissive_surfaces": 0.1, "best_sample": 8},
+  {"complexity": 0.5, "triangles": 25000, "dynamic_objects": 1, "light_sources": 3, "reflective_surfaces": 0.2, "refractive_surfaces": 0.1, "emissive_surfaces": 0.1, "best_sample": 8},
+  {"complexity": 0.7, "triangles": 50000, "dynamic_objects": 2, "light_sources": 4, "reflective_surfaces": 0.3, "refractive_surfaces": 0.1, "emissive_surfaces": 0.2, "best_sample": 12},
+  {"complexity": 1.0, "triangles": 100000, "dynamic_objects": 3, "light_sources": 5, "reflective_surfaces": 0.3, "refractive_surfaces": 0.2, "emissive_surfaces": 0.2, "best_sample": 16},
+  {"complexity": 1.2, "triangles": 150000, "dynamic_objects": 5, "light_sources": 6, "reflective_surfaces": 0.4, "refractive_surfaces": 0.2, "emissive_surfaces": 0.3, "best_sample": 20},
+  {"complexity": 1.5, "triangles": 200000, "dynamic_objects": 8, "light_sources": 8, "reflective_surfaces": 0.5, "refractive_surfaces": 0.3, "emissive_surfaces": 0.3, "best_sample": 24},
+  {"complexity": 1.8, "triangles": 300000, "dynamic_objects": 10, "light_sources": 10, "reflective_surfaces": 0.6, "refractive_surfaces": 0.4, "emissive_surfaces": 0.4, "best_sample": 28},
+  {"complexity": 2.0, "triangles": 500000, "dynamic_objects": 15, "light_sources": 15, "reflective_surfaces": 0.7, "refractive_surfaces": 0.5, "emissive_surfaces": 0.5, "best_sample": 32},
+  {"complexity": 2.5, "triangles": 800000, "dynamic_objects": 20, "light_sources": 20, "reflective_surfaces": 0.8, "refractive_surfaces": 0.6, "emissive_surfaces": 0.6, "best_sample": 40},
+  {"complexity": 3.0, "triangles": 1000000, "dynamic_objects": 25, "light_sources": 25, "reflective_surfaces": 0.9, "refractive_surfaces": 0.7, "emissive_surfaces": 0.7, "best_sample": 48},
+  {"complexity": 3.5, "triangles": 1500000, "dynamic_objects": 30, "light_sources": 30, "reflective_surfaces": 0.95, "refractive_surfaces": 0.8, "emissive_surfaces": 0.8, "best_sample": 56},
+  {"complexity": 4.0, "triangles": 2000000, "dynamic_objects": 40, "light_sources": 40, "reflective_surfaces": 0.98, "refractive_surfaces": 0.9, "emissive_surfaces": 0.9, "best_sample": 64},
+  {"complexity": 0.4, "triangles": 15000, "dynamic_objects": 0, "light_sources": 2, "reflective_surfaces": 0.15, "refractive_surfaces": 0.05, "emissive_surfaces": 0.05, "best_sample": 10},
+  {"complexity": 0.9, "triangles": 75000, "dynamic_objects": 4, "light_sources": 5, "reflective_surfaces": 0.35, "refractive_surfaces": 0.15, "emissive_surfaces": 0.15, "best_sample": 18},
+  {"complexity": 1.3, "triangles": 175000, "dynamic_objects": 12, "light_sources": 12, "reflective_surfaces": 0.55, "refractive_surfaces": 0.35, "emissive_surfaces": 0.35, "best_sample": 30},
+  {"complexity": 2.2, "triangles": 600000, "dynamic_objects": 35, "light_sources": 35, "reflective_surfaces": 0.85, "refractive_surfaces": 0.65, "emissive_surfaces": 0.65, "best_sample": 52},
+  {"complexity": 2.8, "triangles": 900000, "dynamic_objects": 45, "light_sources": 45, "reflective_surfaces": 0.92, "refractive_surfaces": 0.75, "emissive_surfaces": 0.75, "best_sample": 60},
+  {"complexity": 1.7, "triangles": 250000, "dynamic_objects": 18, "light_sources": 18, "reflective_surfaces": 0.65, "refractive_surfaces": 0.45, "emissive_surfaces": 0.45, "best_sample": 36}
+]
